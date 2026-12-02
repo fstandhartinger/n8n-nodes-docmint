@@ -473,6 +473,8 @@ Stated plainly, because a README that only lists strengths is not much use:
 
 ## Links
 
+- Word, Excel and PowerPoint templates in n8n: this node, a plain HTTP Request node and a
+  Code node, compared side by side: <https://docmint.app.mintapis.com/n8n-word-template>
 - Docs: <https://docmint.app.mintapis.com/docs>
 - Dashboard: <https://docmint.app.mintapis.com/dashboard>
 - Capabilities of the running build: <https://docmint.app.mintapis.com/v1/capabilities>
